@@ -1,0 +1,56 @@
+.reflections-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 900px;
+}
+
+.reflection-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px 32px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #2f5d50;
+}
+
+.reflection-card h3 {
+  color: #2f5d50;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.reflection-card p {
+  color: #444;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.reflection-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.reflection-tag.lecture {
+  background: #e6f2ee;
+  color: #2f5d50;
+}
+
+.reflection-tag.blended {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.reflection-tag.absent {
+  background: #f8d7da;
+  color: #842029;
+}
+
+.reflection-tag.presentation {
+  background: #dbeafe;
+  color: #1e40af;
+}

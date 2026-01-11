@@ -1,0 +1,63 @@
+.academic-wrapper {
+  max-width: 1000px;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  color: #2f5d50;
+  margin-bottom: 30px;
+}
+
+.academic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.academic-card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+  transition: 0.25s ease;
+}
+
+.academic-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+.academic-icon {
+  font-size: 34px;
+  color: #2f5d50;
+  margin-bottom: 12px;
+}
+
+.academic-card h3 {
+  color: #2f5d50;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.academic-card p {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.academic-card a {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #2f5d50;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.academic-card a:hover {
+  opacity: 0.9;
+}

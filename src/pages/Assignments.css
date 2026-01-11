@@ -1,0 +1,87 @@
+.assignments-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Card */
+.assignment-card {
+  background: white;
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.assignment-card h3 {
+  color: #2f5d50;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+/* Type badge */
+.type {
+  display: inline-block;
+  background: #eef4f1;
+  color: #2f5d50;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+/* Description */
+.desc {
+  color: #444;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* Meta info */
+.meta {
+  font-size: 0.85rem;
+  color: #6b6b6b;
+  margin-bottom: 6px;
+}
+
+/* Buttons */
+.download-btn {
+  margin-top: 18px;
+  background: linear-gradient(135deg, #2f5d50, #3f7d6a);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.download-btn:hover {
+  background: linear-gradient(135deg, #254a41, #2f5d50);
+}
+
+/* Placeholder */
+.placeholder {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+}
