@@ -46,13 +46,6 @@ export default function Activities() {
         </ul>
       </div>
 
-      <div className="video-section">
-        <h3>Introduction Video</h3>
-        <div className="video-placeholder">
-          <span>🎥 Introduction video will be added here</span>
-        </div>
-      </div>
-
     </div>
   );
 }
